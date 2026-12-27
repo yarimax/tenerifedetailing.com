@@ -11,7 +11,7 @@ i18n
                 translation: {
                     CONT_EMPTY: "Los datos de contacto aparecerán aquí.",
                     META_TITLE: "Tenerife Detailing Lab | Detailing de coches en Tenerife", META_DESC: "Detailing profesional en Tenerife: pulido y corrección de pintura, tratamiento cerámico, limpieza de interiores y restauración de faros.", WA_PREFILL: "Hola, quiero pedir cita para detailing.", CONT_CALL: "Llamar",
-                    SALE_TEXT: "Este dominio y la web están en venta ({{price}}).", SALE_CTA: "Comprar", SALE_CLOSE: "Cerrar",
+                    SALE_TEXT: "Este dominio y la web están en venta ({{price}}).", SALE_CTA: "Comprar", SALE_CLOSE: "Cerrar", SALE_MORE: "Detalles",
                     NAV_HOME: "Inicio", NAV_SERVICES: "Servicios", NAV_PORTFOLIO: "Proyectos", NAV_CONTACT: "Contacto",
                     HERO_T1: "Detallado", HERO_TG: "profesional", HERO_T2: "en Tenerife", HERO_SUB: "Cuidado premium para su vehículo. Cerámica, PDR y restauración.", HERO_CTA: "Solicitar cita",
                     HERO_FEAT_1: "Protección Cerámica 9H", HERO_FEAT_2: "Restauración & PDR", HERO_FEAT_3: "Calidad Premium",
@@ -35,7 +35,7 @@ i18n
                 translation: {
                     CONT_EMPTY: "Здесь появятся контактные данные.",
                     META_TITLE: "Tenerife Detailing Lab | Детейлинг на Тенерифе", META_DESC: "Профессиональный детейлинг на Тенерифе: полировка и коррекция ЛКП, керамика, химчистка салона и восстановление фар.", WA_PREFILL: "Здравствуйте, хочу записаться на детейлинг.", CONT_CALL: "Позвонить",
-                    SALE_TEXT: "Этот домен и сайт продаются ({{price}}).", SALE_CTA: "Купить", SALE_CLOSE: "Закрыть",
+                    SALE_TEXT: "Этот домен и сайт продаются ({{price}}).", SALE_CTA: "Купить", SALE_CLOSE: "Закрыть", SALE_MORE: "Подробнее",
                     NAV_HOME: "Главная", NAV_SERVICES: "Услуги", NAV_PORTFOLIO: "Работы", NAV_CONTACT: "Контакты",
                     HERO_T1: "Профессиональный", HERO_TG: "детейлинг", HERO_T2: "на Тенерифе", HERO_SUB: "Премиальный уход за авто. Керамика, PDR и реставрация.", HERO_CTA: "Записаться",
                     HERO_FEAT_1: "Керамическая защита 9H", HERO_FEAT_2: "Реставрация и PDR", HERO_FEAT_3: "Премиальное качество",
@@ -59,7 +59,7 @@ i18n
                 translation: {
                     CONT_EMPTY: "Contact details will appear here.",
                     META_TITLE: "Tenerife Detailing Lab | Car Detailing in Tenerife", META_DESC: "Professional car detailing in Tenerife: paint polishing and correction, ceramic coating, deep interior cleaning and headlight restoration.", WA_PREFILL: "Hi, I would like to book a detailing appointment.", CONT_CALL: "Call",
-                    SALE_TEXT: "This domain and website are for sale ({{price}}).", SALE_CTA: "Buy now", SALE_CLOSE: "Close",
+                    SALE_TEXT: "This domain and website are for sale ({{price}}).", SALE_CTA: "Buy now", SALE_CLOSE: "Close", SALE_MORE: "Details",
                     NAV_HOME: "Home", NAV_SERVICES: "Services", NAV_PORTFOLIO: "Portfolio", NAV_CONTACT: "Contact",
                     HERO_T1: "Professional", HERO_TG: "detailing", HERO_T2: "in Tenerife", HERO_SUB: "Premium car care. Ceramic, PDR and restoration.", HERO_CTA: "Book Now",
                     HERO_FEAT_1: "9H Ceramic Protection", HERO_FEAT_2: "Restoration & PDR", HERO_FEAT_3: "Premium Quality",
@@ -83,7 +83,7 @@ i18n
                 translation: {
                     CONT_EMPTY: "Kontaktdaten erscheinen hier.",
                     META_TITLE: "Tenerife Detailing Lab | Autoaufbereitung auf Teneriffa", META_DESC: "Professionelle Autoaufbereitung auf Teneriffa: Lackpolitur und -korrektur, Keramikversiegelung, Innenraumreinigung und Scheinwerferaufbereitung.", WA_PREFILL: "Hallo, ich möchte einen Detailing-Termin buchen.", CONT_CALL: "Anrufen",
-                    SALE_TEXT: "Diese Domain und Website stehen zum Verkauf ({{price}}).", SALE_CTA: "Kaufen", SALE_CLOSE: "Schließen",
+                    SALE_TEXT: "Diese Domain und Website stehen zum Verkauf ({{price}}).", SALE_CTA: "Kaufen", SALE_CLOSE: "Schließen", SALE_MORE: "Details",
                     NAV_HOME: "Startseite", NAV_SERVICES: "Leistungen", NAV_PORTFOLIO: "Portfolio", NAV_CONTACT: "Kontakt",
                     HERO_T1: "Professionelles", HERO_TG: "detailing", HERO_T2: "auf Teneriffa", HERO_SUB: "Premium-Pflege. Keramik, PDR und Restaurierung.", HERO_CTA: "Termin buchen",
                     HERO_FEAT_1: "9H Keramikschutz", HERO_FEAT_2: "Restaurierung & PDR", HERO_FEAT_3: "Premium-Qualität",

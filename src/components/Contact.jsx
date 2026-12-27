@@ -15,7 +15,7 @@ export default function Contact() {
     <section id="contact" className="py-24 bg-[#050505]">
       <div className="max-w-7xl mx-auto px-6">
 
-        <h2 className="text-7xl md:text-9xl font-black text-white uppercase tracking-tighter leading-none mb-16">
+        <h2 className="text-5xl sm:text-7xl md:text-9xl font-black text-white uppercase tracking-tighter leading-none mb-16">
           {t('CONT_TITLE')}<span className="text-blue-500">.</span>
         </h2>
 

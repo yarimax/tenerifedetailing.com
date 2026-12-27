@@ -14,7 +14,7 @@ const site = {
   },
 
   // Public site address (used for SEO tags, sitemap and social previews)
-  url: 'https://tenerifedetailing.com',
+  url: 'https://www.tenerifedetailing.com',
 
   // Contacts. Leave a field empty ('') to hide its button on the site.
   // phone: international format, e.g. '+34600000000'
@@ -38,11 +38,16 @@ const site = {
   // Opening hours text shown on the page, per language. Empty = not shown.
   hoursText: { es: '', en: '', de: '', ru: '' },
 
-  // "This site is for sale" banner. Set enabled: false after the sale.
+  // "This site is for sale" banner and offer section.
+  // Set enabled: false after the sale to remove both.
   forSale: {
     enabled: true,
-    url: 'https://tenerifedetailing.com',
+    // Spaceship "buy now" link: adds the domain to the buyer's cart.
+    url: 'https://www.spaceship.com/marketplace/buy-now/x1_yhMBNDDjUsTDocNcc9G/tenerifedetailing.com',
     price: '$290',
+    domainExpires: '2027-03-24',
+    renewPrice: '$10.68',
+    icannFee: '$0.20',
   },
 };
 

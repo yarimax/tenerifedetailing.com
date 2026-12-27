@@ -31,7 +31,7 @@ export default function Hero() {
           </div>
 
           {/* Заголовок */}
-          <h1 className="text-5xl sm:text-7xl md:text-8xl font-black text-white uppercase tracking-tighter leading-none mb-8">
+          <h1 className="text-[clamp(1.7rem,8.2vw,3rem)] sm:text-7xl md:text-8xl font-black text-white uppercase tracking-tighter leading-none mb-8">
             {t('HERO_T1')} <br /> 
             <span className="text-blue-500">
               {t('HERO_TG')}

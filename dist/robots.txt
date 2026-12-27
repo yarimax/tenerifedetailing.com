@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://tenerifedetailing.com/sitemap.xml
+Sitemap: https://www.tenerifedetailing.com/sitemap.xml

@@ -7,6 +7,7 @@ import Gallery from './components/Gallery';
 import Contact from './components/Contact';
 import Footer from './components/Footer';
 import ForSaleBanner from './components/ForSaleBanner';
+import Offer from './components/Offer';
 import { MessageCircle } from 'lucide-react';
 import site, { waLink } from './config';
 
@@ -38,6 +39,7 @@ function Page() {
         <Services />
         <Gallery />
         <Contact />
+        <Offer />
       </main>
       <Footer />
 
