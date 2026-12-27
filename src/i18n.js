@@ -9,6 +9,7 @@ i18n
         resources: {
             es: {
                 translation: {
+                    CONT_EMPTY: "Los datos de contacto aparecerán aquí.",
                     META_TITLE: "Tenerife Detailing Lab | Detailing de coches en Tenerife", META_DESC: "Detailing profesional en Tenerife: pulido y corrección de pintura, tratamiento cerámico, limpieza de interiores y restauración de faros.", WA_PREFILL: "Hola, quiero pedir cita para detailing.", CONT_CALL: "Llamar",
                     SALE_TEXT: "Este dominio y la web están en venta ({{price}}).", SALE_CTA: "Comprar", SALE_CLOSE: "Cerrar",
                     NAV_HOME: "Inicio", NAV_SERVICES: "Servicios", NAV_PORTFOLIO: "Proyectos", NAV_CONTACT: "Contacto",
@@ -26,12 +27,13 @@ i18n
                     GAL_TITLE_1: "Nuestros", GAL_TITLE_GLOW: "Proyectos", GAL_SUB: "Trabajo de precisión",
                     GAL_1: "CERÁMICA PREMIUM", GAL_2: "REPARACIÓN PDR", GAL_3: "DETALLADO DE INTERIOR", GAL_4: "PULIDO DE FAROS",
                     GAL_LINK: "VER PROYECTO →",
-                    CONT_TITLE: "Contacto", CONT_ADDR: "C. de Valois, 33, 38400 Puerto de la Cruz", CONT_HOURS: "Lunes - Viernes: 09:00 - 17:00", CONT_WA: "WhatsApp",
+                    CONT_TITLE: "Contacto", CONT_WA: "WhatsApp",
                     FOOTER_R: "Todos los derechos reservados.", FOLLOW: "SÍGUENOS"
                 }
             },
             ru: {
                 translation: {
+                    CONT_EMPTY: "Здесь появятся контактные данные.",
                     META_TITLE: "Tenerife Detailing Lab | Детейлинг на Тенерифе", META_DESC: "Профессиональный детейлинг на Тенерифе: полировка и коррекция ЛКП, керамика, химчистка салона и восстановление фар.", WA_PREFILL: "Здравствуйте, хочу записаться на детейлинг.", CONT_CALL: "Позвонить",
                     SALE_TEXT: "Этот домен и сайт продаются ({{price}}).", SALE_CTA: "Купить", SALE_CLOSE: "Закрыть",
                     NAV_HOME: "Главная", NAV_SERVICES: "Услуги", NAV_PORTFOLIO: "Работы", NAV_CONTACT: "Контакты",
@@ -49,12 +51,13 @@ i18n
                     GAL_TITLE_1: "Наши", GAL_TITLE_GLOW: "Работы", GAL_SUB: "Точность в деталях",
                     GAL_1: "ПРЕМИУМ КЕРАМИКА", GAL_2: "УДАЛЕНИЕ ВМЯТИН", GAL_3: "ДЕТЕЙЛИНГ САЛОНА", GAL_4: "ПОЛИРОВКА ФАР",
                     GAL_LINK: "ПОДРОБНЕЕ →",
-                    CONT_TITLE: "Контакты", CONT_ADDR: "C. de Valois, 33, 38400 Пуэрто-де-ла-Крус", CONT_HOURS: "Пн - Пт: 09:00 - 17:00", CONT_WA: "WhatsApp",
+                    CONT_TITLE: "Контакты", CONT_WA: "WhatsApp",
                     FOOTER_R: "Все права защищены.", FOLLOW: "МЫ В СЕТЯХ"
                 }
             },
             en: {
                 translation: {
+                    CONT_EMPTY: "Contact details will appear here.",
                     META_TITLE: "Tenerife Detailing Lab | Car Detailing in Tenerife", META_DESC: "Professional car detailing in Tenerife: paint polishing and correction, ceramic coating, deep interior cleaning and headlight restoration.", WA_PREFILL: "Hi, I would like to book a detailing appointment.", CONT_CALL: "Call",
                     SALE_TEXT: "This domain and website are for sale ({{price}}).", SALE_CTA: "Buy now", SALE_CLOSE: "Close",
                     NAV_HOME: "Home", NAV_SERVICES: "Services", NAV_PORTFOLIO: "Portfolio", NAV_CONTACT: "Contact",
@@ -72,12 +75,13 @@ i18n
                     GAL_TITLE_1: "Our", GAL_TITLE_GLOW: "Projects", GAL_SUB: "Precision Work",
                     GAL_1: "PREMIUM CERAMIC", GAL_2: "PDR REPAIR", GAL_3: "INTERIOR DETAILING", GAL_4: "HEADLIGHT POLISHING",
                     GAL_LINK: "VIEW PROJECT →",
-                    CONT_TITLE: "Contact", CONT_ADDR: "C. de Valois, 33, 38400 Puerto de la Cruz", CONT_HOURS: "Mon - Fri: 09:00 - 17:00", CONT_WA: "WhatsApp",
+                    CONT_TITLE: "Contact", CONT_WA: "WhatsApp",
                     FOOTER_R: "All rights reserved.", FOLLOW: "FOLLOW US"
                 }
             },
             de: {
                 translation: {
+                    CONT_EMPTY: "Kontaktdaten erscheinen hier.",
                     META_TITLE: "Tenerife Detailing Lab | Autoaufbereitung auf Teneriffa", META_DESC: "Professionelle Autoaufbereitung auf Teneriffa: Lackpolitur und -korrektur, Keramikversiegelung, Innenraumreinigung und Scheinwerferaufbereitung.", WA_PREFILL: "Hallo, ich möchte einen Detailing-Termin buchen.", CONT_CALL: "Anrufen",
                     SALE_TEXT: "Diese Domain und Website stehen zum Verkauf ({{price}}).", SALE_CTA: "Kaufen", SALE_CLOSE: "Schließen",
                     NAV_HOME: "Startseite", NAV_SERVICES: "Leistungen", NAV_PORTFOLIO: "Portfolio", NAV_CONTACT: "Kontakt",
@@ -95,7 +99,7 @@ i18n
                     GAL_TITLE_1: "Unsere", GAL_TITLE_GLOW: "Projekte", GAL_SUB: "Präzisionsarbeit",
                     GAL_1: "PREMIUM KERAMIK", GAL_2: "PDR REPARATUR", GAL_3: "INNENRAUM DETAILING", GAL_4: "SCHEINWERFER POLITUR",
                     GAL_LINK: "PROJEKT ANSEHEN →",
-                    CONT_TITLE: "Kontakt", CONT_ADDR: "C. de Valois, 33, 38400 Puerto de la Cruz", CONT_HOURS: "Mo - Fr: 09:00 - 17:00", CONT_WA: "WhatsApp",
+                    CONT_TITLE: "Kontakt", CONT_WA: "WhatsApp",
                     FOOTER_R: "Alle Rechte vorbehalten.", FOLLOW: "FOLGEN"
                 }
             }

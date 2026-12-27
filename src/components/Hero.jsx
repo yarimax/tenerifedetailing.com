@@ -47,8 +47,8 @@ export default function Hero() {
           {/* Кнопка */}
           <div className="flex flex-col sm:flex-row gap-6 mb-14">
             <a 
-              href={waLink(t('WA_PREFILL'))}
-              target="_blank"
+              href={site.whatsapp ? waLink(t('WA_PREFILL')) : '#contact'}
+              target={site.whatsapp ? '_blank' : undefined}
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 bg-blue-500 hover:bg-blue-600 text-white px-8 py-4 rounded-full text-xs font-black uppercase tracking-widest transition-all shadow-lg shadow-blue-500/20 hover:scale-105"
             >

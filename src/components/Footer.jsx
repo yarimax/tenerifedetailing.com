@@ -28,14 +28,15 @@ export default function Footer() {
             </div>
           </a>
 
-          {/* Блок соцмереж у стилі макета */}
+          {/* Social links: shown only when set in src/config.js */}
+          {(site.whatsapp || site.instagram) && (
           <div className="flex flex-col items-center md:items-end gap-3">
             <span className="text-xs font-bold uppercase tracking-widest text-gray-400">
               {t('FOLLOW')}
             </span>
             <div className="flex gap-4">
               {/* WhatsApp (Фірмовий зелений стиль) */}
-              <a 
+              {site.whatsapp && <a 
                 href={waLink(t('WA_PREFILL'))}
                 aria-label="WhatsApp" 
                 target="_blank" 
@@ -43,10 +44,10 @@ export default function Footer() {
                 className="w-12 h-12 rounded-full border border-white/20 bg-white/5 flex items-center justify-center text-white hover:bg-[#25D366] hover:border-[#25D366] hover:scale-110 transition-all duration-300 shadow-lg"
               >
                 <MessageCircle size={15} />
-              </a>
+              </a>}
 
               {/* Instagram (Фірмовий градієнтний стиль) */}
-              <a 
+              {site.instagram && <a 
                 href={site.instagram}
                 aria-label="Instagram" 
                 target="_blank" 
@@ -54,10 +55,10 @@ export default function Footer() {
                 className="w-12 h-12 rounded-full border border-white/20 bg-white/5 flex items-center justify-center text-white hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] hover:border-transparent hover:scale-110 transition-all duration-300 shadow-lg"
               >
                 <Instagram size={15} />
-              </a>
+              </a>}
             </div>
           </div>
-
+          )}
         </div>
 
         {/* Копірайт */}

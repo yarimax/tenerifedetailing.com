@@ -16,19 +16,22 @@ function seoFromConfig() {
     name: site.brand.fullName,
     url,
     image: `${url}/og-image.png`,
-    telephone: site.phone,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: site.address.street,
-      addressLocality: site.address.city,
-      postalCode: site.address.postalCode,
-      addressRegion: site.address.region,
-      addressCountry: site.address.country,
-    },
-    openingHours: site.openingHours,
-    sameAs: [site.instagram],
     areaServed: 'Tenerife',
   }
+  // Only include details that are filled in src/config.js
+  if (site.phone) jsonLd.telephone = site.phone
+  if (site.openingHours) jsonLd.openingHours = site.openingHours
+  if (site.instagram) jsonLd.sameAs = [site.instagram]
+  const address = {
+    '@type': 'PostalAddress',
+    streetAddress: site.address.street,
+    addressLocality: site.address.city,
+    postalCode: site.address.postalCode,
+    addressRegion: site.address.region,
+    addressCountry: site.address.country,
+  }
+  for (const k of Object.keys(address)) if (!address[k]) delete address[k]
+  jsonLd.address = address
 
   const hreflang = [
     ...LANGS.map((l) => `<link rel="alternate" hreflang="${l}" href="${url}/?lang=${l}" />`),

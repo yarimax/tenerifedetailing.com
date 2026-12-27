@@ -41,7 +41,8 @@ function Page() {
       </main>
       <Footer />
 
-      {/* Floating WhatsApp button */}
+      {/* Floating WhatsApp button (only when a number is set in config) */}
+      {site.whatsapp && (
       <a
         href={waLink(t('WA_PREFILL'))}
         target="_blank"
@@ -53,6 +54,7 @@ function Page() {
       >
         <MessageCircle size={28} />
       </a>
+      )}
 
       <ForSaleBanner />
     </div>

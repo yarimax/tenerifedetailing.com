@@ -16,20 +16,27 @@ const site = {
   // Public site address (used for SEO tags, sitemap and social previews)
   url: 'https://tenerifedetailing.com',
 
-  // Contacts. Phone in international format, digits only for WhatsApp.
-  phone: '+34633260683',
-  whatsapp: '34633260683',
-  instagram: 'https://www.instagram.com/detailermax/',
+  // Contacts. Leave a field empty ('') to hide its button on the site.
+  // phone: international format, e.g. '+34600000000'
+  // whatsapp: digits only, e.g. '34600000000'
+  // instagram: full profile link, e.g. 'https://www.instagram.com/yourbusiness/'
+  phone: '',
+  whatsapp: '',
+  instagram: '',
 
-  // Shown in the "Contact" section and in Google business markup
+  // Shown in the "Contact" section and in Google business markup.
+  // Leave street empty to hide the address.
   address: {
-    street: 'C. de Valois, 33',
-    city: 'Puerto de la Cruz',
-    postalCode: '38400',
-    region: 'Santa Cruz de Tenerife',
+    street: '',
+    city: '',
+    postalCode: '',
+    region: 'Tenerife',
     country: 'ES',
   },
-  openingHours: 'Mo-Fr 09:00-17:00',
+  // Opening hours for Google, e.g. 'Mo-Fr 09:00-18:00'. Empty = not shown.
+  openingHours: '',
+  // Opening hours text shown on the page, per language. Empty = not shown.
+  hoursText: { es: '', en: '', de: '', ru: '' },
 
   // "This site is for sale" banner. Set enabled: false after the sale.
   forSale: {
@@ -40,6 +47,10 @@ const site = {
 };
 
 export const waLink = (text = '') =>
-  `https://wa.me/${site.whatsapp}${text ? `?text=${encodeURIComponent(text)}` : ''}`;
+  site.whatsapp
+    ? `https://wa.me/${site.whatsapp}${text ? `?text=${encodeURIComponent(text)}` : ''}`
+    : '';
+
+export const hasContacts = () => Boolean(site.whatsapp || site.phone || site.instagram);
 
 export default site;
