@@ -1,5 +1,6 @@
 import { useTranslation } from 'react-i18next';
-import { Clock, MessageCircle, Phone, Instagram } from 'lucide-react';
+import { Clock, MessageCircle, Phone, Instagram, MapPin } from 'lucide-react';
+import site, { waLink } from '../config';
 
 export default function Contact() {
   const { t } = useTranslation();
@@ -16,6 +17,16 @@ export default function Contact() {
         {/* Контакти та графік роботи */}
         <div className="flex flex-col gap-8 max-w-2xl">
 
+          {/* Адреса */}
+          <div className="flex gap-5 items-center">
+            <div className="w-12 h-12 rounded-2xl bg-blue-500/10 flex items-center justify-center text-blue-500 shrink-0">
+              <MapPin size={24} />
+            </div>
+            <p className="text-white font-bold text-lg">
+              {site.address.street}, {site.address.postalCode} {site.address.city}
+            </p>
+          </div>
+
           {/* Графік роботи */}
           <div className="flex gap-5 items-center">
             <div className="w-12 h-12 rounded-2xl bg-blue-500/10 flex items-center justify-center text-blue-500 shrink-0">
@@ -29,7 +40,7 @@ export default function Contact() {
             
             {/* WhatsApp */}
             <a
-              href="https://wa.me/34633260683"
+              href={waLink(t('WA_PREFILL'))}
               target="_blank"
               rel="noopener noreferrer"
               className="relative inline-flex items-center gap-3 bg-[#25D366] text-white px-8 py-4 rounded-full font-black uppercase tracking-widest transition-all duration-300 hover:bg-[#20ba5a] hover:scale-105 active:scale-95 shadow-xl shadow-[#25D366]/20 text-sm group overflow-hidden"
@@ -41,7 +52,7 @@ export default function Contact() {
 
             {/* Instagram (detailermax) */}
             <a
-              href="https://www.instagram.com/detailermax/"
+              href={site.instagram}
               target="_blank"
               rel="noopener noreferrer"
               referrerPolicy="no-referrer"
@@ -52,10 +63,10 @@ export default function Contact() {
 
             {/* Дзвінок */}
             <a
-              href="tel:+34633260683"
+              href={`tel:${site.phone}`}
               className="inline-flex items-center gap-3 bg-white/5 border border-white/10 text-white px-8 py-4 rounded-full font-black uppercase tracking-widest hover:bg-white/10 transition-all text-sm"
             >
-              <Phone size={18} /> {t('CONT_CALL', 'Call')}
+              <Phone size={18} /> {t('CONT_CALL')}
             </a>
 
           </div>

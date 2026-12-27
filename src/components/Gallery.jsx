@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next';
 
 export default function Gallery() {
   const { i18n } = useTranslation();
-  const lang = (i18n.language || 'es').slice(0, 2).toLowerCase();
+  const lang = (i18n.resolvedLanguage || i18n.language || 'es').slice(0, 2).toLowerCase();
 
   const content = {
     es: {
@@ -94,7 +94,7 @@ export default function Gallery() {
   const t = content[lang] || content.es;
 
   return (
-    <section id="gallery" className="py-24 bg-[#0a0a0a] text-white">
+    <section id="portfolio" className="py-24 bg-[#0a0a0a] text-white">
       <div className="max-w-7xl mx-auto px-6">
         <div className="mb-16">
           <h2 className="text-5xl md:text-7xl font-black uppercase tracking-tighter">
@@ -113,6 +113,7 @@ export default function Gallery() {
                 <img
                   src={item.image}
                   alt={item.title}
+                  loading="lazy"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0a0a0a] via-transparent to-transparent opacity-70" />

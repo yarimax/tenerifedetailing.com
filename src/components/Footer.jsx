@@ -1,5 +1,6 @@
 import { Droplets, Instagram, MessageCircle } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import site, { waLink } from '../config';
 
 export default function Footer() {
   const { t } = useTranslation();
@@ -16,13 +17,13 @@ export default function Footer() {
             </div>
             <div className="flex flex-col text-left">
               <span className="text-white font-black uppercase text-xl leading-none tracking-tight">
-                TENERIFE
+                {site.brand.line1}
               </span>
               <span className="text-blue-500 font-bold uppercase text-[10px] leading-tight tracking-widest">
-                Detailing
+                {site.brand.line2}
               </span>
               <span className="text-gray-400 font-medium uppercase text-[8px] leading-tight tracking-widest">
-                LAB
+                {site.brand.line3}
               </span>
             </div>
           </a>
@@ -35,7 +36,8 @@ export default function Footer() {
             <div className="flex gap-4">
               {/* WhatsApp (Фірмовий зелений стиль) */}
               <a 
-                href="https://wa.me/34633260683" 
+                href={waLink(t('WA_PREFILL'))}
+                aria-label="WhatsApp" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-12 h-12 rounded-full border border-white/20 bg-white/5 flex items-center justify-center text-white hover:bg-[#25D366] hover:border-[#25D366] hover:scale-110 transition-all duration-300 shadow-lg"
@@ -45,7 +47,8 @@ export default function Footer() {
 
               {/* Instagram (Фірмовий градієнтний стиль) */}
               <a 
-                href="https://instagram.com" 
+                href={site.instagram}
+                aria-label="Instagram" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-12 h-12 rounded-full border border-white/20 bg-white/5 flex items-center justify-center text-white hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] hover:border-transparent hover:scale-110 transition-all duration-300 shadow-lg"
@@ -61,7 +64,7 @@ export default function Footer() {
   
 
         <div className="pt-6 text-center text-xs text-gray-500 font-medium tracking-wide">
-          © 2026 Tenerife Detailing LAB. {t('FOOTER_R')}
+          © {new Date().getFullYear()} {site.brand.fullName}. {t('FOOTER_R')}
         </div>
       </div>
     </footer>

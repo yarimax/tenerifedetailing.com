@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Menu, X, Droplets } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import site from '../config';
 
 export default function Navbar() {
   const { t, i18n } = useTranslation();
@@ -24,13 +25,13 @@ export default function Navbar() {
           </div>
           <div className="flex flex-col text-left">
             <span className="text-white font-black uppercase text-xl leading-none tracking-tight">
-              TENERIFE
+              {site.brand.line1}
             </span>
             <span className="text-blue-500 font-bold uppercase text-[10px] leading-tight tracking-widest mt-0.5">
-              DETAILING
+              {site.brand.line2}
             </span>
             <span className="text-gray-400 font-semibold uppercase text-[8px] leading-tight tracking-[0.25em]">
-              LAB
+              {site.brand.line3}
             </span>
           </div>
         </a>
@@ -49,7 +50,7 @@ export default function Navbar() {
               <button
                 key={lng}
                 onClick={() => i18n.changeLanguage(lng)}
-                className={`text-xs font-black uppercase transition-all ${i18n.language.startsWith(lng) ? 'text-blue-500' : 'text-gray-600 hover:text-gray-300'}`}
+                className={`text-xs font-black uppercase transition-all ${(i18n.resolvedLanguage || i18n.language || '').startsWith(lng) ? 'text-blue-500' : 'text-gray-600 hover:text-gray-300'}`}
               >
                 {lng}
               </button>
@@ -58,7 +59,7 @@ export default function Navbar() {
         </div>
 
         {/* Кнопка мобільного меню */}
-        <button onClick={() => setMobileOpen(!mobileOpen)} className="md:hidden text-white">
+        <button onClick={() => setMobileOpen(!mobileOpen)} aria-label="Menu" className="md:hidden text-white">
           {mobileOpen ? <X size={28} /> : <Menu size={28} />}
         </button>
       </div>
@@ -76,7 +77,7 @@ export default function Navbar() {
               <button 
                 key={lng} 
                 onClick={() => { i18n.changeLanguage(lng); setMobileOpen(false); }} 
-                className={`uppercase font-black text-sm ${i18n.language.startsWith(lng) ? 'text-blue-500' : 'text-gray-500'}`}
+                className={`uppercase font-black text-sm ${(i18n.resolvedLanguage || i18n.language || '').startsWith(lng) ? 'text-blue-500' : 'text-gray-500'}`}
               >
                 {lng}
               </button>

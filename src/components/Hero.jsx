@@ -1,5 +1,6 @@
 import { Zap, MapPin, ShieldCheck, Sparkles, Award } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import site, { waLink } from '../config';
 
 export default function Hero() {
   const { t } = useTranslation();
@@ -11,7 +12,8 @@ export default function Hero() {
       <div className="absolute inset-0 z-0 overflow-hidden">
         <img 
           src="https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&w=2000&q=80" 
-          alt="Procar Detailing Tenerife" 
+          alt={`${site.brand.fullName}: car detailing in Tenerife`}
+          fetchPriority="high" 
           className="w-full h-full object-cover opacity-30 scale-105"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#050505]/60 via-[#050505]/80 to-[#050505]" />
@@ -45,7 +47,7 @@ export default function Hero() {
           {/* Кнопка */}
           <div className="flex flex-col sm:flex-row gap-6 mb-14">
             <a 
-              href="https://wa.me/34633260683"
+              href={waLink(t('WA_PREFILL'))}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 bg-blue-500 hover:bg-blue-600 text-white px-8 py-4 rounded-full text-xs font-black uppercase tracking-widest transition-all shadow-lg shadow-blue-500/20 hover:scale-105"

@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next';
 
 export default function Services() {
   const { i18n } = useTranslation();
-  const lang = (i18n.language || 'es').slice(0, 2).toLowerCase();
+  const lang = (i18n.resolvedLanguage || i18n.language || 'es').slice(0, 2).toLowerCase();
 
   const content = {
     es: {
@@ -153,6 +153,7 @@ export default function Services() {
                 <img
                   src={item.image}
                   alt={item.title}
+                  loading="lazy"
                   className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent opacity-80" />
